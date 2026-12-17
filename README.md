@@ -16,6 +16,7 @@ Verified, machine-readable dataset (`JSON` & `CSV`) and zero-dependency Node.js 
 | [`data/units.json`](data/units.json) / [`data/units.csv`](data/units.csv) | **26** | Complete release roster (Grassland, Sands Of Eternity, Shiverpeak, and Lobby Secret): `id`, `name`, `world`, `rarity`, `isBoss`, `isCrafted`, `maxLevel`, `energyCost`, `unlockMethod`, `role`, `campaignTier`, `endlessTier`, and `verifiedStatsSummary`. |
 | [`data/music-notes.json`](data/music-notes.json) / [`data/music-notes.csv`](data/music-notes.csv) | **10** | All 10 hidden Lobby Musical Notes (`White` through `Cyan`) with exact area, directions, parkour difficulty, and timestamped YouTube video links for unlocking the `Maestro` badge and crafting `Bass Booster`. |
 | [`data/badges.json`](data/badges.json) / [`data/badges.csv`](data/badges.csv) | **17** | All 17 official Roblox badges captured on Dec 17, 2026 with exact `awardedCount`, `pastDayAwardedCount`, `winRatePercentage`, category, and unlock notes. |
+| [`data/updates.json`](data/updates.json) / [`data/patch-notes.csv`](data/patch-notes.csv) | **8 patch items** | Official Void Squad Discord `#faq` codes verdict (`"There will be no codes in Reverse TD"`), `#small-changes` balance & QoL patch notes (Dec 9 - Dec 17, 2026), World 4 `Undead Fields` teaser (`#sneak-peeks`), and verified `#builds` / `#images` meta notes. |
 
 ## All 26 Verified Units (Dec 17, 2026 Release Build)
 
@@ -33,7 +34,7 @@ Crate units upgrade up to **Level 10** (`+20%` base Damage & HP per level). All 
 | **Cryogen** | Shiverpeak | Rare | 3E | 10 | Ranged DPS / Slow Debuffer | A | **S** |
 | **Sun Priest** | Sands Of Eternity | Legendary | 3E | 10 | Ranged DPS | A | A |
 | **Monolith** | Sands Of Eternity | Epic | 4E | 10 | Heavy Tank | A | A |
-| **Little Sun** | Sands Of Eternity | Crafted | 0E | 1 | Anti-Freeze Support | A | A |
+| **Little Sun** | Sands Of Eternity | Crafted | 0E | 1 | Anti-Freeze Support | **S** | **S** |
 | **Essence Cultist** | Grassland | Mythic | Boss (0E) | 10 | Boss / Squad Healer | A | B |
 | **Pharaoh's Curse** | Sands Of Eternity | Rare | 2E | 10 | Ranged DPS | A | B |
 | **Mummy** | Sands Of Eternity | Common | 0E | 10 | 0-Cost Swarm / Debuffer | A | A |
@@ -50,10 +51,28 @@ Crate units upgrade up to **Level 10** (`+20%` base Damage & HP per level). All 
 | **Barb** | Grassland | Common | 1E | 10 | Starter Melee | D | D |
 | **Spirit Of Hope** | Grassland | Crafted | 0E | 1 | 0-Cost Healer | D | D |
 
+*Tier ratings are editorial assessments informed by Void Squad Discord `#builds` recommendations and release progression guides (e.g., **Little Sun** is rated `S` / `S` editorially alongside **Bass Booster** as a priority Craft unit for its `0E` Shiverpeak/Endless anti-freeze value).*
+
+## Official Void Squad Discord Updates (Dec 9 - Dec 17, 2026)
+
+Structured in [`data/updates.json`](data/updates.json) and [`data/patch-notes.csv`](data/patch-notes.csv):
+
+- **Official Codes Verdict (`#faq`, Community Manager `Tiago [VOID]`, Dec 17, 2026):** `"There will be no codes in Reverse TD."` `[RELEASE] Reverse Tower Defense` (by `・Void Squad・`, Place ID `97517793711454`) has no code redemption UI and `0` active promo codes. Warning: viral promo codes for *"Reversed Tower Defense"* belong to a completely separate toilet-themed Roblox game and do not work here.
+- **Official Balance & QoL Patch Notes (`#small-changes`, Owner `Mr Miko`):**
+  - **Dec 17, 2026:** `Tornado` push slightly weakened; `Sands Of Eternity` Endless `Desert Core` max cap set to `3` (previously unlimited); `Rebound` no longer works on the Main Base.
+  - **Dec 14, 2026:** Auto-rejoin added in matches (rejoins after retrying while idle; does not work in Endless runs longer than 20 minutes).
+  - **Dec 9, 2026:** `Divine Cross` shields reduced `5 -> 3` per wave; `Rebound` buffed `10% -> 20%` (Main Base interaction later removed on Dec 17); Endless completion rewards now include `Echo` (max `5` per round, `10` with `x2 Echo` gamepass) and max Unit Crates cap raised `20 -> 50`; new Skill Tree upgrade `In a Hurry` (`100,000 Gold`, crates open almost instantly).
+- **World 4 Teaser (`#sneak-peeks`, Owner `Mr Miko`, Dec 14, 2026):** **Undead Fields** (*"Not everyone rests in peace"*). Units, crate pool, Echo currency, and release date are TBA.
+- **Verified Community Meta Notes (`#builds` & `#images`):**
+  - Priority Crafts: `Bass Booster` and `Little Sun` are frequently recommended Craft units in `#builds`.
+  - Desert Nightmare Pairing: `Pharaoh's Curse` (`2E`; Discord shorthand: `Pharaoh Curse`) paired with `0E Mummy` (Curse on death + body-blocking).
+  - Desert Speedrun Runes (`#images`): `Crit`, `Explosive` (shorthand: `Explosion`), and `Chaining` runes appear together in Desert Nightmare speedrun setups (unverified tooltip details are intentionally omitted).
+  - Early Speed Clears: `Boulder` + `Bass Booster` speed buff (`Cyan Hype`).
+
 ## 10 Lobby Music Notes & 17 Official Badges
 
 - **Lobby Secret (`Maestro` badge, 10,049 awards / 1.1% win rate):** Collect all 10 hidden notes (`White`, `Black`, `Purple`, `Red`, `Orange`, `Green`, `Blue`, `Pink`, `Yellow`, `Cyan`) plus `25,000 Gold` to craft **Bass Booster**. Use the interactive browser checklist at [bylab.app/reverse-tower-defense/music-notes/](https://bylab.app/reverse-tower-defense/music-notes/).
-- **Codes & Badge Rarity Snapshot (Dec 17, 2026):** As of Dec 17, 2026, `[RELEASE] Reverse Tower Defense` has no in-game code redemption UI or active promo codes. Track live free bonuses (such as `+20% Gold` via the `・Void Squad・` Roblox group) and all 17 badges (from `Wildheart` at `89,634` awards / `11.1%` down to `Cold Blooded` at `5` awards / `0.0%`) at [bylab.app/reverse-tower-defense/codes/](https://bylab.app/reverse-tower-defense/codes/).
+- **Official Codes Verdict & Badge Rarity Snapshot (Dec 17, 2026):** Officially confirmed in `#faq` (`Tiago [VOID]`): `"There will be no codes in Reverse TD"` (beware fake codes for *"Reversed Tower Defense"*). Track verified free bonuses (such as `+20% Gold` via the `・Void Squad・` Roblox group) and all 17 badges (from `Wildheart` at `89,634` awards / `11.1%` down to `Cold Blooded` at `5` awards / `0.0%`) at [bylab.app/reverse-tower-defense/codes/](https://bylab.app/reverse-tower-defense/codes/).
 
 ## CLI Squad Planner (Node.js >= 18, Zero Dependencies)
 

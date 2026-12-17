@@ -9,7 +9,7 @@ snowy-squad,Snowy Squad,Shiverpeak,Mythic,true,false,10,,Ice Crate (Shiverpeak),
 cryogen,Cryogen,Shiverpeak,Rare,false,false,10,3,Ice Crate (Shiverpeak),Ranged DPS / Slow Debuffer,A,S,3 Energy base (2 with Energy Mastery); ranged carry with tower fire-rate slow.
 sun-priest,Sun Priest,Sands Of Eternity,Legendary,false,false,10,3,Sand Crate (Sands Of Eternity),Ranged DPS,A,A,3 Energy base (2 with Energy Mastery); strong long-range upgrade over Pharaoh's Curse.
 monolith,Monolith,Sands Of Eternity,Epic,false,false,10,4,Sand Crate (Sands Of Eternity),Heavy Tank,A,A,4 Energy base (3 with Energy Mastery); dramatically higher HP than Rocky.
-little-sun,Little Sun,Sands Of Eternity,Crafted,false,true,1,0,Crafting Area,Anti-Freeze Support,A,A,Max Level 1 crafted unit; 0 Energy deploy cost with 20-range Warmth aura.
+little-sun,Little Sun,Sands Of Eternity,Crafted,false,true,1,0,Crafting Area,Anti-Freeze Support,S,S,Max Level 1 crafted unit; 0 Energy deploy cost with 20-range Warmth aura.
 essence-cultist,Essence Cultist,Grassland,Mythic,true,false,10,,Grass Crate (Grassland),Boss / Squad Healer,A,B,Lvl 1 verified (Max 10); HP 680; DMG 5; ATK CD 0.5s; SPD 8; RNG 20; Skill RNG 40; Skill CD 60s; Spawn CD 0s
 pharaohs-curse,Pharaoh's Curse,Sands Of Eternity,Rare,false,false,10,2,Sand Crate (Sands Of Eternity),Ranged DPS,A,B,2 Energy base (1 with Energy Mastery); reliable mid-game ranged damage.
 mummy,Mummy,Sands Of Eternity,Common,false,false,10,0,Sand Crate (Sands Of Eternity),0-Cost Swarm / Debuffer,A,A,0 Energy cost; synergies directly with Urn Keeper (spawns 5 Mummies at your Mummy's level).

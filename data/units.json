@@ -1,5 +1,5 @@
 {
-  "schemaVersion": "1.0.0",
+  "schemaVersion": "1.1.0",
   "game": "[RELEASE] Reverse Tower Defense",
   "placeId": 97517793711454,
   "universeId": 10780237328,
@@ -106,9 +106,9 @@
         "spawnCooldown": 25
       },
       "strengths": [
-        "Guaranteed craftable S-tier support with zero crate RNG",
+        "Frequently recommended alongside Little Sun as a priority Craft unit in Void Squad #builds (zero crate RNG)",
         "All 4 Hype buffs stack when cycling modes during active play",
-        "Essential for Speedrunner badge (Cyan Hype + Boulder), Sands/Shiverpeak clears, and Endless leaderboards"
+        "Essential for early speed clears (Boulder + Bass Booster speed buff), Speedrunner badge, Sands/Shiverpeak clears, and Endless leaderboards"
       ],
       "weaknesses": [
         "Deals 0 damage and has only 100 HP (Max Level 1, cannot be level-upgraded)",
@@ -178,7 +178,7 @@
       },
       "strengths": [
         "Best value Uncommon in the game; trivial to pull and upgrade to Level 10",
-        "Pairs with Explosive Rune for heavy burst on death",
+        "Pairs with Explosive Rune (Discord shorthand: Explosion) for burst on death, and with Bass Booster speed buff (Cyan Hype) for early speed clears",
         "Core unit for solo Sands Of Eternity AFK farming, Speedrunner badge, and Aura Farmer badge"
       ],
       "weaknesses": [
@@ -419,8 +419,8 @@
         "support",
         "antiFreeze"
       ],
-      "campaignTier": "A",
-      "endlessTier": "A",
+      "campaignTier": "S",
+      "endlessTier": "S",
       "verifiedStatsSummary": "Max Level 1 crafted unit; 0 Energy deploy cost with 20-range Warmth aura.",
       "ability": "Ignores Towers. Grants Warmth to units within 20 range, preventing your squad from being frozen by Shiverpeak towers.",
       "stats": {
@@ -430,13 +430,14 @@
         "profile": "Max Level 1 crafted unit; 0 Energy deploy cost with 20-range Warmth aura."
       },
       "strengths": [
-        "0 Energy cost: completely free to deploy alongside any squad",
-        "Mandatory counter for Shiverpeak Nightmare and Endless freeze mechanics",
+        "Frequently recommended alongside Bass Booster as a priority Craft unit in Void Squad #builds (editorial S/S rating reflects its 0E anti-freeze value)",
+        "0 Energy cost: completely free to deploy alongside any Shiverpeak or Endless squad",
+        "Mandatory anti-freeze utility for Shiverpeak Nightmare and Endless via its 20-range Warmth aura",
         "Ignores towers to keep pace with your pushing squad"
       ],
       "weaknesses": [
-        "Provides no combat value outside Shiverpeak (skip on Grassland and Sands)",
-        "Max Level 1 crafted unit (no level upgrades)"
+        "Specialized utility: minimal combat value on Grassland and Sands Of Eternity outside freeze maps",
+        "Max Level 1 crafted unit (no level upgrades) and requires farming 250 Ancient Echo"
       ]
     },
     {
@@ -508,6 +509,7 @@
       },
       "strengths": [
         "Cheap 2 Energy cost (1 with Energy Mastery)",
+        "Strong Desert Nightmare pairing alongside 0E Mummy (Mummy brings 0-Energy Curse on death and body-blocking; often called 'Pharaoh Curse' in Discord #builds)",
         "Easy to pull and level as your bridge ranged DPS before pulling Sun Priest"
       ],
       "weaknesses": [
@@ -542,7 +544,7 @@
       "strengths": [
         "0 Energy cost provides free bonus damage, body-blocking, and Curse debuffs",
         "Mandatory to upgrade to Level 10 if running Urn Keeper",
-        "Pairs cleanly with Boulder for easy Sands Of Eternity AFK runs"
+        "Pairs cleanly with Pharaoh's Curse (Discord shorthand: Pharaoh Curse) for Desert Nightmare clears and with Boulder for Sands Of Eternity AFK runs"
       ],
       "weaknesses": [
         "Not worth a slot before unlocking extra Unit Slots (Army Expansion) in the Skill Tree"

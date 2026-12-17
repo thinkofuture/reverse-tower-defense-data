@@ -1,0 +1,113 @@
+{
+  "schemaVersion": "1.0.0",
+  "game": "[RELEASE] Reverse Tower Defense",
+  "placeId": 97517793711454,
+  "universeId": 10780237328,
+  "creatorGroup": "・Void Squad・",
+  "snapshotDate": "2026-12-17",
+  "companionUrls": {
+    "root": "https://bylab.app/reverse-tower-defense/",
+    "musicNotes": "https://bylab.app/reverse-tower-defense/music-notes/",
+    "codes": "https://bylab.app/reverse-tower-defense/codes/"
+  },
+  "disclaimer": "Unofficial fan-made dataset. Not affiliated with Roblox or ・Void Squad・.",
+  "codesStatus": {
+    "hasCodeSystem": false,
+    "officialPolicy": "Officially Confirmed: No Codes in Reverse TD",
+    "officialSource": "Void Squad Discord #faq (Community Manager Tiago [VOID], Dec 17, 2026)",
+    "officialFaqQ": "Is there any codes in the game?",
+    "officialFaqA": "There will be no codes in Reverse TD",
+    "activeCodes": [],
+    "expiredCodes": [],
+    "lastChecked": "2026-12-17",
+    "summary": "Officially confirmed on Dec 17, 2026 in the Void Squad Discord #faq by Community Manager Tiago [VOID]: \"There will be no codes in Reverse TD.\" [RELEASE] Reverse Tower Defense (by ・Void Squad・, Place ID 97517793711454) has no code redemption UI and 0 active promo codes.",
+    "wrongGameWarning": "Do not waste time testing codes for \"Reversed Tower Defense\" (a separate toilet-themed Roblox TD game). Those promo codes do not exist in ・Void Squad・ Reverse Tower Defense.",
+    "verifiedFreeBonuses": [
+      {
+        "name": "Join ・Void Squad・ Roblox Group",
+        "reward": "Permanent +20% Gold from match completion rewards.",
+        "url": "https://www.roblox.com/communities/14061029"
+      },
+      {
+        "name": "In-Game Achievements Tab",
+        "reward": "Free Rune Crates, Potion Crates, Gold, and extra Luck (Demolisher, Loot Hunter, Level Up, Gold Digger).",
+        "url": null
+      },
+      {
+        "name": "10 Lobby Music Notes Secret Quest",
+        "reward": "Awards Maestro badge & title and unlocks crafting S-tier Bass Booster (25,000 Gold) with zero crate RNG.",
+        "url": "https://bylab.app/reverse-tower-defense/music-notes/"
+      },
+      {
+        "name": "AFK Auto-Retry Farming Setup",
+        "reward": "Farm ~200-300 Grass Crates/hr hands-free via Auto-Spawn + Settings -> Auto Ready, Auto Retry, Auto Time Speed.",
+        "url": "https://bylab.app/reverse-tower-defense/#progression"
+      }
+    ]
+  },
+  "patchNotes": [
+    {
+      "date": "2026-12-17",
+      "dateLabel": "Dec 17, 2026",
+      "channel": "#small-changes",
+      "author": "Mr Miko (Owner)",
+      "source": "Void Squad Discord #small-changes (Owner Mr Miko)",
+      "changes": [
+        "Tornado: slightly weaker push.",
+        "Sands Of Eternity Endless: max cap of Desert Core set to 3 (previously unlimited).",
+        "Rebound: no longer works on the Main Base."
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "dateLabel": "Dec 14, 2026",
+      "channel": "#small-changes",
+      "author": "Mr Miko (Owner)",
+      "source": "Void Squad Discord #small-changes (Owner Mr Miko)",
+      "changes": [
+        "Auto-rejoin added in matches: rejoins after retrying while idle (does not work in Endless runs longer than 20 minutes)."
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "dateLabel": "Dec 9, 2026",
+      "channel": "#small-changes",
+      "author": "Mr Miko (Owner)",
+      "source": "Void Squad Discord #small-changes (Owner Mr Miko)",
+      "changes": [
+        "Divine Cross: shields reduced 5 -> 3 per wave.",
+        "Rebound: buffed from 10% to 20% (note: the Dec 17 patch later removed its Main Base interaction).",
+        "Endless Completion Rewards: now include Echo (max 5 per round, or 10 with the x2 Echo gamepass) and raised max Unit Crates cap 20 -> 50.",
+        "New Skill Tree upgrade: In a Hurry (100,000 Gold; crates open almost instantly)."
+      ]
+    }
+  ],
+  "world4Teaser": {
+    "name": "Undead Fields",
+    "tagline": "Not everyone rests in peace",
+    "announcedDate": "2026-12-14",
+    "announcedLabel": "Dec 14, 2026",
+    "channel": "#sneak-peeks",
+    "author": "Mr Miko (Owner)",
+    "source": "Void Squad Discord #sneak-peeks (Owner Mr Miko)",
+    "status": "Teased upcoming World 4 (no units, stats, or release date announced yet)."
+  },
+  "communityMetaNotes": [
+    "Priority Crafts (#builds): Bass Booster and Little Sun are frequently recommended Craft units in Discord #builds; our editorial S/S rating for Little Sun reflects its 0E anti-freeze value.",
+    "Desert Nightmare Pairing (#builds): Pharaoh's Curse (2E; Discord shorthand: Pharaoh Curse) + 0E Mummy appears in community Sands Of Eternity Nightmare clear setups.",
+    "Desert Speedrun Runes (#images): Crit, Explosive (Discord shorthand: Explosion), and Chaining runes appear together in Desert Nightmare speedrun setups shared in #images (exact unverified tooltip mechanics are intentionally omitted).",
+    "Early Speed Clears (#builds): Boulder + Bass Booster speed buff (Cyan Hype) is used for fast early clears and Wave 1 speedruns."
+  ],
+  "progressionUpdates": {
+    "autoRejoinNote": "Auto-rejoin added Dec 14, 2026 (#small-changes, Mr Miko): rejoins matches after retrying while idle (does not work in Endless runs longer than 20 minutes).",
+    "endlessRewardsNote": "Endless completion rewards (Dec 9, 2026 patch): now include Echo (max 5 per round, 10 with x2 Echo gamepass) and raised max Unit Crates cap from 20 to 50.",
+    "inAHurrySkillTreeNode": {
+      "name": "In a Hurry",
+      "branch": "Orange / Gold",
+      "maxRank": 1,
+      "cost": "100,000 Gold",
+      "addedDate": "2026-12-09",
+      "effect": "Crates open almost instantly."
+    }
+  }
+}

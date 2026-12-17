@@ -9,10 +9,15 @@ const DATA_DIR = path.resolve(__dirname, '../data');
 const UNITS_DATA = JSON.parse(fs.readFileSync(path.join(DATA_DIR, 'units.json'), 'utf8'));
 const NOTES_DATA = JSON.parse(fs.readFileSync(path.join(DATA_DIR, 'music-notes.json'), 'utf8'));
 const BADGES_DATA = JSON.parse(fs.readFileSync(path.join(DATA_DIR, 'badges.json'), 'utf8'));
+const UPDATES_DATA = JSON.parse(fs.readFileSync(path.join(DATA_DIR, 'updates.json'), 'utf8'));
 
 export const UNITS = UNITS_DATA.units;
 export const MUSIC_NOTES = NOTES_DATA.notes;
 export const BADGES = BADGES_DATA.badges;
+export const UPDATES = UPDATES_DATA;
+export const CODES_STATUS = UPDATES_DATA.codesStatus;
+export const PATCH_NOTES = UPDATES_DATA.patchNotes;
+export const WORLD4_TEASER = UPDATES_DATA.world4Teaser;
 
 const UNIT_MAP = new Map(UNITS.map((u) => [u.id, u]));
 const TIER_SCORE = { S: 5, A: 4, B: 3, C: 2, D: 1 };

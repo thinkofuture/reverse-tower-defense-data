@@ -1,8 +1,8 @@
 {
   "name": "reverse-tower-defense-data",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "type": "module",
-  "description": "Verified open dataset for Roblox Reverse Tower Defense: all 26 units, 10 Lobby Music Notes, and 17 official badges.",
+  "description": "Verified open dataset for Roblox Reverse Tower Defense: all 26 units, 10 Lobby Music Notes, 17 official badges, and official Void Squad Discord patch notes & codes status.",
   "main": "./scripts/squad-planner.mjs",
   "bin": {
     "rtd-squad-planner": "./scripts/squad-planner.mjs"
@@ -11,7 +11,8 @@
     ".": "./scripts/squad-planner.mjs",
     "./units": "./data/units.json",
     "./music-notes": "./data/music-notes.json",
-    "./badges": "./data/badges.json"
+    "./badges": "./data/badges.json",
+    "./updates": "./data/updates.json"
   },
   "scripts": {
     "test": "node --test test/data.test.mjs",

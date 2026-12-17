@@ -1,10 +1,10 @@
 id,name,description,category,awardedCount,pastDayAwardedCount,winRatePercentage,winRateLabel,howToUnlock
 1326173251583686,Wildheart,Beat Grassland on Nightmare,Campaign Nightmare,89634,44078,11.1,11.1%,Clear Grassland on Nightmare difficulty (also unlocks Sands Of Eternity). Recommended starter duo: Rocky + Knight/Archer.
-1388199496545684,Dunewalker,Beat Sands Of Eternity on Nightmare,Campaign Nightmare,17911,6947,1.7,1.7%,Clear Sands Of Eternity on Nightmare difficulty (also unlocks Shiverpeak). Recommended core: Boulder + Monolith + Sun Priest + Bass Booster.
+1388199496545684,Dunewalker,Beat Sands Of Eternity on Nightmare,Campaign Nightmare,17911,6947,1.7,1.7%,"Clear Sands Of Eternity on Nightmare difficulty (also unlocks Shiverpeak). Popular community setups: Pharaoh's Curse (Pharaoh Curse) + 0E Mummy, or Boulder + Monolith + Sun Priest + Bass Booster."
 2959487860023593,Icebreaker,Beat Shiverpeak on Nightmare,Campaign Nightmare,5688,2153,0.5,0.5%,Clear Shiverpeak on Nightmare difficulty. Craft Little Sun (250 Ancient Echo) first to prevent Freeze.
 45669540123100,Maestro,Collect all Music Notes,Lobby Secret,10049,4398,1.1,1.1%,"Find all 10 colored Musical Notes hidden around the lobby (White, Black, Purple, Red, Orange, Green, Blue, Pink, Yellow, Cyan)."
 457639372849572,Puppet,Choose Indecisive and Hopeless in Endless,Endless Challenge,7352,3105,0.8,0.8%,"During an Endless run, select both the Indecisive and Hopeless modifiers when offered."
-1434853155775556,Speedrunner,Win during wave 1,Challenge,4289,1623,0.4,0.4%,Destroy the Main Base before Wave 2 begins. Fastest method: Grassland Chill with high-level Boulder + Bass Booster (Cyan Hype).
+1434853155775556,Speedrunner,Win during wave 1,Challenge,4289,1623,0.4,0.4%,"Destroy the Main Base before Wave 2 begins. Fastest method: Grassland Chill with high-level Boulder + Bass Booster (Cyan Hype speed buff); Crit, Explosive (Explosion), and Chaining runes also appear in speedrun builds."
 851753068525427,Aura Farmer,Win solo with only 1 unit spawned,Challenge,3862,1577,0.4,0.4%,"Enter Grassland Chill solo and spawn only 1 high-level unit (e.g., Lvl 8-10 Boulder) to clear the entire path and base."
 4329265177149878,Just a Baby,Win without spawning units or using potions,Challenge,2619,1127,0.3,0.3%,Play co-op with a friend who clears the match while you spawn 0 units and use 0 potions (or let your auto-spawn Boss finish if eligible).
 2343782907597599,Rich! Millionaire!,"Have 1,000,000 Gold",Economy,808,321,0.1,0.1%,"Hold 1,000,000 Gold at once. Max Skill Tree Gold Boost, join ・Void Squad・ (+20% Gold), and AFK Nightmare."
@@ -13,6 +13,6 @@ id,name,description,category,awardedCount,pastDayAwardedCount,winRatePercentage,
 1777928379768457,Overgrown,Beat round 25 in Grassland Endless,Endless Milestone,326,128,0,0.0%,Survive and beat Round 25 in Grassland Endless mode.
 3846231182150422,Champion,Reach top 10 on any endless leaderboard,Leaderboard,120,18,0,0.0%,Reach Top 10 on any Endless leaderboard.
 4187471958999169,Juiced Up,Have 10 effects on one of your units at once,Challenge,98,34,0,0.0%,Stack 10 simultaneous buffs/effects on a single unit (combine all 4 Bass Booster Hype modes + Aegis Protection + Little Sun Warmth + Potions + Runes + Shields).
-3994829329038242,Sun God,Beat round 25 in Sands Of Eternity Endless,Endless Milestone,18,4,0,0.0%,"Beat Round 25 in Sands Of Eternity Endless mode (only 18 players globally as of Dec 17, 2026)."
+3994829329038242,Sun God,Beat round 25 in Sands Of Eternity Endless,Endless Milestone,18,4,0,0.0%,"Beat Round 25 in Sands Of Eternity Endless mode (only 18 players globally as of Dec 17, 2026; note the Dec 17 patch capped Desert Core at max 3)."
 1130464012591210,The One,Reach #1 on any endless leaderboard,Leaderboard,18,2,0,0.0%,Claim the #1 overall rank on any map's Endless leaderboard.
 3605689086708882,Cold Blooded,Beat round 25 in Shiverpeak Endless,Endless Milestone,5,0,0,0.0%,"Beat Round 25 in Shiverpeak Endless mode (rarest badge in the game: only 5 players globally as of Dec 17, 2026)."

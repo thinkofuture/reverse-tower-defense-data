@@ -1,0 +1,9 @@
+date,channel,author,category,subject,change
+2026-12-17,#small-changes,Mr Miko,Balance,Tornado,Slightly weaker push.
+2026-12-17,#small-changes,Mr Miko,Endless,Sands Of Eternity,Max cap of Desert Core set to 3 (previously unlimited).
+2026-12-17,#small-changes,Mr Miko,Balance,Rebound,No longer works on the Main Base.
+2026-12-14,#small-changes,Mr Miko,QoL,Auto-rejoin,Added in matches: rejoins after retrying while idle (does not work in Endless runs longer than 20 minutes).
+2026-12-09,#small-changes,Mr Miko,Balance,Divine Cross,Shields reduced 5 -> 3 per wave.
+2026-12-09,#small-changes,Mr Miko,Balance,Rebound,Buffed from 10% to 20% (Dec 17 patch later removed Main Base interaction).
+2026-12-09,#small-changes,Mr Miko,Rewards,Endless Completion Rewards,"Now include Echo (max 5 per round, 10 with x2 Echo gamepass) and raised max Unit Crates cap 20 -> 50."
+2026-12-09,#small-changes,Mr Miko,Skill Tree,In a Hurry,"New 100,000 Gold upgrade: crates open almost instantly."
