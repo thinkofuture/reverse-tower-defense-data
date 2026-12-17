@@ -1,0 +1,272 @@
+{
+  "schemaVersion": "1.0.0",
+  "game": "[RELEASE] Reverse Tower Defense",
+  "placeId": 97517793711454,
+  "snapshotDate": "2026-12-17",
+  "companionUrl": "https://bylab.app/reverse-tower-defense/music-notes/",
+  "disclaimer": "Unofficial fan-made dataset. Not affiliated with Roblox or ・Void Squad・.",
+  "totalNotes": 10,
+  "reward": {
+    "badgeName": "Maestro",
+    "badgeId": 45669540123100,
+    "titleName": "Maestro",
+    "awardedCount": 10049,
+    "winRateLabel": "1.1%",
+    "howToEquipTitle": "Click the Star icon in the top-left corner and scroll down to equip Maestro.",
+    "craftableUnit": "Bass Booster",
+    "additionalGoldCost": 25000,
+    "noteBehavior": "Once picked up in Roblox, a Music Note permanently disappears from your lobby view."
+  },
+  "notes": [
+    {
+      "order": 1,
+      "id": "white-note",
+      "color": "White",
+      "name": "White Musical Note",
+      "hex": "#f8fafc",
+      "area": "Spawn Plaza",
+      "exactLocation": "From Spawn, walk to the gray statue right next to the spawn area and jump on top of the statue's head/shoulders.",
+      "hint": "Right next to Spawn: look up on top of the gray statue.",
+      "difficulty": "Easy",
+      "youtubeTimestamps": [
+        {
+          "videoId": "W6KQq0P1qRE",
+          "timestampSec": 13,
+          "timestampLabel": "0:13",
+          "url": "https://www.youtube.com/watch?v=W6KQq0P1qRE&t=13s"
+        },
+        {
+          "videoId": "OFglMaNZvYI",
+          "timestampSec": 0,
+          "timestampLabel": "0:00",
+          "url": "https://www.youtube.com/watch?v=OFglMaNZvYI&t=0s"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "id": "black-note",
+      "color": "Black",
+      "name": "Black Musical Note",
+      "hex": "#1e293b",
+      "area": "Crafting Bridge",
+      "exactLocation": "Drop/walk directly underneath the bridge that connects Spawn to the Crafting area.",
+      "hint": "Look under the bridge leading to Crafting, not on top of it.",
+      "difficulty": "Easy",
+      "youtubeTimestamps": [
+        {
+          "videoId": "W6KQq0P1qRE",
+          "timestampSec": 23,
+          "timestampLabel": "0:23",
+          "url": "https://www.youtube.com/watch?v=W6KQq0P1qRE&t=23s"
+        },
+        {
+          "videoId": "OFglMaNZvYI",
+          "timestampSec": 7,
+          "timestampLabel": "0:07",
+          "url": "https://www.youtube.com/watch?v=OFglMaNZvYI&t=7s"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "id": "purple-note",
+      "color": "Purple",
+      "name": "Purple Musical Note",
+      "hex": "#a855f7",
+      "area": "Crafting Island",
+      "exactLocation": "Cross the bridge into the Crafting area, parkour up the stacked stones next to the large Crafting statue, and jump onto the top of the big statue.",
+      "hint": "Use the side rocks near the Crafting island to climb the tall statue.",
+      "difficulty": "Medium",
+      "youtubeTimestamps": [
+        {
+          "videoId": "W6KQq0P1qRE",
+          "timestampSec": 33,
+          "timestampLabel": "0:33",
+          "url": "https://www.youtube.com/watch?v=W6KQq0P1qRE&t=33s"
+        },
+        {
+          "videoId": "OFglMaNZvYI",
+          "timestampSec": 16,
+          "timestampLabel": "0:16",
+          "url": "https://www.youtube.com/watch?v=OFglMaNZvYI&t=16s"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "id": "red-note",
+      "color": "Red",
+      "name": "Red Musical Note",
+      "hex": "#ef4444",
+      "area": "Outer Floating Islands (Crafting Side)",
+      "exactLocation": "From the Crafting side, jump across to the outer island and hop onto the smaller island with a trigger pad. Step on the pad to spawn temporary steps leading down to the next island, step on the second pad, follow the path to the final small island, and check behind the tree.",
+      "hint": "Two-stage trigger pad parkour off the Crafting side; note hides behind the tree at the end.",
+      "difficulty": "Hard",
+      "youtubeTimestamps": [
+        {
+          "videoId": "W6KQq0P1qRE",
+          "timestampSec": 44,
+          "timestampLabel": "0:44",
+          "url": "https://www.youtube.com/watch?v=W6KQq0P1qRE&t=44s"
+        },
+        {
+          "videoId": "OFglMaNZvYI",
+          "timestampSec": 30,
+          "timestampLabel": "0:30",
+          "url": "https://www.youtube.com/watch?v=OFglMaNZvYI&t=30s"
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "id": "orange-note",
+      "color": "Orange",
+      "name": "Orange Musical Note",
+      "hex": "#f97316",
+      "area": "Play Area Big Tree Island",
+      "exactLocation": "Head to the Play area, jump onto the small stepping island, then onto the big island with the giant tree. Climb up the tree roots/legs onto the upper tree branch to grab the Orange Note.",
+      "hint": "Climb the tree roots carefully: walking slowly helps prevent overshooting the branch.",
+      "difficulty": "Hard",
+      "youtubeTimestamps": [
+        {
+          "videoId": "W6KQq0P1qRE",
+          "timestampSec": 62,
+          "timestampLabel": "1:02",
+          "url": "https://www.youtube.com/watch?v=W6KQq0P1qRE&t=62s"
+        },
+        {
+          "videoId": "OFglMaNZvYI",
+          "timestampSec": 138,
+          "timestampLabel": "2:18",
+          "url": "https://www.youtube.com/watch?v=OFglMaNZvYI&t=138s"
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "id": "green-note",
+      "color": "Green",
+      "name": "Green Musical Note",
+      "hex": "#22c55e",
+      "area": "Play Area Elevated Pad Island",
+      "exactLocation": "Return to the Play area, jump to the small island and then the big island, hop to the side island and step on its trigger pad, then return to the big island and follow the newly spawned steps up to the elevated small island. The Green Note is behind the tree.",
+      "hint": "Trigger the pad on the side island first, then turn back to climb the stairs behind the big island.",
+      "difficulty": "Medium",
+      "youtubeTimestamps": [
+        {
+          "videoId": "W6KQq0P1qRE",
+          "timestampSec": 80,
+          "timestampLabel": "1:20",
+          "url": "https://www.youtube.com/watch?v=W6KQq0P1qRE&t=80s"
+        },
+        {
+          "videoId": "OFglMaNZvYI",
+          "timestampSec": 108,
+          "timestampLabel": "1:48",
+          "url": "https://www.youtube.com/watch?v=OFglMaNZvYI&t=108s"
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "id": "blue-note",
+      "color": "Blue",
+      "name": "Blue Musical Note",
+      "hex": "#3b82f6",
+      "area": "Merchant / Restock Shop",
+      "exactLocation": "From Spawn, cross the bridge to the Merchant / Restock shop, walk behind the stall where the wooden crates/boxes are stacked, and step inside the boxes.",
+      "hint": "Hidden inside the cluster of wooden crates behind the Restock Merchant stall.",
+      "difficulty": "Easy",
+      "youtubeTimestamps": [
+        {
+          "videoId": "W6KQq0P1qRE",
+          "timestampSec": 99,
+          "timestampLabel": "1:39",
+          "url": "https://www.youtube.com/watch?v=W6KQq0P1qRE&t=99s"
+        },
+        {
+          "videoId": "OFglMaNZvYI",
+          "timestampSec": 55,
+          "timestampLabel": "0:55",
+          "url": "https://www.youtube.com/watch?v=OFglMaNZvYI&t=55s"
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "id": "pink-note",
+      "color": "Pink",
+      "name": "Pink Musical Note",
+      "hex": "#ec4899",
+      "area": "Restock Shop Outer Islands",
+      "exactLocation": "Starting from the Merchant / Restock shop, jump over to the nearby small island, hop onto the big island, and then jump across to the adjacent small island to collect the Pink Note.",
+      "hint": "Simple island-hop chain starting behind the Merchant shop (no pad needed).",
+      "difficulty": "Medium",
+      "youtubeTimestamps": [
+        {
+          "videoId": "W6KQq0P1qRE",
+          "timestampSec": 112,
+          "timestampLabel": "1:52",
+          "url": "https://www.youtube.com/watch?v=W6KQq0P1qRE&t=112s"
+        },
+        {
+          "videoId": "OFglMaNZvYI",
+          "timestampSec": 97,
+          "timestampLabel": "1:37",
+          "url": "https://www.youtube.com/watch?v=OFglMaNZvYI&t=97s"
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "id": "yellow-note",
+      "color": "Yellow",
+      "name": "Yellow Musical Note",
+      "hex": "#eab308",
+      "area": "Restock Shop Pad Island",
+      "exactLocation": "From the big island near the Restock shop, jump to the medium-sized island, hop to the smaller island and step on the trigger pad, then run back to the big island with the tree and jump across the newly spawned pads to the small island.",
+      "hint": "Step on the far pad near the Restock islands, then sprint back to use the spawned floating pads.",
+      "difficulty": "Hard",
+      "youtubeTimestamps": [
+        {
+          "videoId": "W6KQq0P1qRE",
+          "timestampSec": 125,
+          "timestampLabel": "2:05",
+          "url": "https://www.youtube.com/watch?v=W6KQq0P1qRE&t=125s"
+        },
+        {
+          "videoId": "OFglMaNZvYI",
+          "timestampSec": 79,
+          "timestampLabel": "1:19",
+          "url": "https://www.youtube.com/watch?v=OFglMaNZvYI&t=79s"
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "id": "cyan-note",
+      "color": "Cyan",
+      "name": "Cyan Musical Note",
+      "hex": "#06b6d4",
+      "area": "Leaderboards Area",
+      "exactLocation": "Walk straight ahead from Spawn's gray statue to the Leaderboards area and check directly behind the Cyan (Shiverpeak) leaderboard board.",
+      "hint": "Walk behind the cyan-colored leaderboard stele opposite Spawn.",
+      "difficulty": "Easy",
+      "youtubeTimestamps": [
+        {
+          "videoId": "W6KQq0P1qRE",
+          "timestampSec": 144,
+          "timestampLabel": "2:24",
+          "url": "https://www.youtube.com/watch?v=W6KQq0P1qRE&t=144s"
+        },
+        {
+          "videoId": "OFglMaNZvYI",
+          "timestampSec": 70,
+          "timestampLabel": "1:10",
+          "url": "https://www.youtube.com/watch?v=OFglMaNZvYI&t=70s"
+        }
+      ]
+    }
+  ]
+}

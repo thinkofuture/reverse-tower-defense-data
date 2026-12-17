@@ -1,0 +1,34 @@
+{
+  "name": "reverse-tower-defense-data",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Verified open dataset for Roblox Reverse Tower Defense: all 26 units, 10 Lobby Music Notes, and 17 official badges.",
+  "main": "./scripts/squad-planner.mjs",
+  "bin": {
+    "rtd-squad-planner": "./scripts/squad-planner.mjs"
+  },
+  "exports": {
+    ".": "./scripts/squad-planner.mjs",
+    "./units": "./data/units.json",
+    "./music-notes": "./data/music-notes.json",
+    "./badges": "./data/badges.json"
+  },
+  "scripts": {
+    "test": "node --test test/data.test.mjs",
+    "plan": "node scripts/squad-planner.mjs"
+  },
+  "keywords": [
+    "roblox",
+    "reverse-tower-defense",
+    "tier-list",
+    "open-data",
+    "dataset",
+    "squad-planner"
+  ],
+  "homepage": "https://bylab.app/reverse-tower-defense/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/thinkofuture/reverse-tower-defense-data.git"
+  },
+  "license": "MIT"
+}

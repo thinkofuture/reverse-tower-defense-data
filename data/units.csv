@@ -1,0 +1,27 @@
+id,name,world,rarity,isBoss,isCrafted,maxLevel,energyCost,unlockMethod,role,campaignTier,endlessTier,verifiedStatsSummary
+winters-edge,Winter's Edge,Shiverpeak,Legendary,false,false,10,4,Ice Crate (Shiverpeak),Melee DPS,S,S,Very high single-target melee DPS; spawns with protective shields so Shiverpeak towers cannot instantly one-shot it.
+bass-booster,Bass Booster,Lobby Secret,Crafted,false,true,1,4,Crafting Area (Secret Quest),Aura Support,S,S,Lvl 1 verified (Max 1); HP 100; DMG 0; ATK CD 0s; SPD 8; RNG 15; Aura RNG 20; Spawn CD 25s
+eye-of-the-dune,Eye Of The Dune,Sands Of Eternity,Mythic,true,false,10,,Sand Crate (Sands Of Eternity),Boss / AoE Debuffer,S,S,Very high HP (tankier than Essence Cultist) with full AoE damage to all towers within range.
+boulder,Boulder,Sands Of Eternity,Uncommon,false,false,10,2,Sand Crate (Sands Of Eternity),Fast Roller / Pusher,S,A,Low 2 Energy cost (1 Energy with Energy Mastery); high speed and strong physical lane push.
+aegis-of-frost,Aegis Of Frost,Shiverpeak,Epic,false,false,10,5,Ice Crate (Shiverpeak),Super Tank / Aura Support,S,S,Lvl 6 verified (Max 10); HP 6000; DMG 0; ATK CD 0s; SPD 26.3 (with buffs / Swift Slot at Lvl 6); RNG 5; Aura RNG 15
+urn-keeper,Urn Keeper,Sands Of Eternity,Crafted,false,true,1,2,Crafting Area,Debuffer / Summoner,S,S,Max Level 1 crafted unit; summon strength scales directly with your Mummy upgrade level.
+snowy-squad,Snowy Squad,Shiverpeak,Mythic,true,false,10,,Ice Crate (Shiverpeak),Boss / Tank & Nuke,A,S,Lvl 3 verified (Max 10); HP 8400; DMG 0
+cryogen,Cryogen,Shiverpeak,Rare,false,false,10,3,Ice Crate (Shiverpeak),Ranged DPS / Slow Debuffer,A,S,3 Energy base (2 with Energy Mastery); ranged carry with tower fire-rate slow.
+sun-priest,Sun Priest,Sands Of Eternity,Legendary,false,false,10,3,Sand Crate (Sands Of Eternity),Ranged DPS,A,A,3 Energy base (2 with Energy Mastery); strong long-range upgrade over Pharaoh's Curse.
+monolith,Monolith,Sands Of Eternity,Epic,false,false,10,4,Sand Crate (Sands Of Eternity),Heavy Tank,A,A,4 Energy base (3 with Energy Mastery); dramatically higher HP than Rocky.
+little-sun,Little Sun,Sands Of Eternity,Crafted,false,true,1,0,Crafting Area,Anti-Freeze Support,A,A,Max Level 1 crafted unit; 0 Energy deploy cost with 20-range Warmth aura.
+essence-cultist,Essence Cultist,Grassland,Mythic,true,false,10,,Grass Crate (Grassland),Boss / Squad Healer,A,B,Lvl 1 verified (Max 10); HP 680; DMG 5; ATK CD 0.5s; SPD 8; RNG 20; Skill RNG 40; Skill CD 60s; Spawn CD 0s
+pharaohs-curse,Pharaoh's Curse,Sands Of Eternity,Rare,false,false,10,2,Sand Crate (Sands Of Eternity),Ranged DPS,A,B,2 Energy base (1 with Energy Mastery); reliable mid-game ranged damage.
+mummy,Mummy,Sands Of Eternity,Common,false,false,10,0,Sand Crate (Sands Of Eternity),0-Cost Swarm / Debuffer,A,A,0 Energy cost; synergies directly with Urn Keeper (spawns 5 Mummies at your Mummy's level).
+frost-spike,Frost Spike,Shiverpeak,Uncommon,false,false,10,3,Ice Crate (Shiverpeak),Damage Reflector / Bruiser,B,B,3 Energy base (2 with Energy Mastery); reflects incoming tower damage.
+frost-bound,Frost Bound,Shiverpeak,Crafted,false,true,1,5,Crafting Area,AoE Slow Debuffer,B,A,Max Level 1 crafted unit; wide 25-range Frostbite tower slow aura.
+chilly-billy,Chilly Billy,Shiverpeak,Crafted,false,true,1,3,Crafting Area,Spawner,B,B,Max Level 1 crafted unit; summons scale with your Snowy's level.
+snowy,Snowy,Shiverpeak,Common,false,false,10,0,Ice Crate (Shiverpeak),0-Cost Burst Nuker,B,C,0 Energy cost; throws itself at towers for burst damage on death.
+rock-golem,Rock Golem,Grassland,Legendary,false,false,10,4,Grass Crate (Grassland),Heavy Tank / Bruiser,B,C,Lvl 2 verified (Max 10); HP 420 (350 at Lvl 1); DMG 18 (15 at Lvl 1); ATK CD 5s; SPD 10; RNG 6; Spawn CD 15s
+knight,Knight,Grassland,Epic,false,false,10,2,Grass Crate (Grassland),Fast Shielded Bruiser,B,D,Lvl 1 verified (Max 10); HP 70; DMG 6; ATK CD 3s; SPD 15; RNG 6; Spawn CD 8s
+rocky,Rocky,Grassland,Rare,false,false,10,2,Grass Crate (Grassland),Early Tank,B,D,Lvl 1 verified (Max 10); HP 125; DMG 3; ATK CD 4s; SPD 8; RNG 6; Spawn CD 6s
+solar-reactor,Solar Reactor,Sands Of Eternity,Crafted,false,true,1,6,Crafting Area,Energy Generator,C,A,Max Level 1 crafted unit; passive +1 Energy every 10s.
+archer,Archer,Grassland,Uncommon,false,false,10,1,Grass Crate (Grassland),Early Ranged DPS,C,D,Lvl 1 verified (Max 10); HP 13; DMG 2.5; ATK CD 2s; SPD 12; RNG 15; Spawn CD 6s
+sproutling,Sproutling,Grassland,Crafted,false,true,1,4,Crafting Area,Shield Support,C,B,Max Level 1 crafted unit; plants shield sprouts every 45-60s.
+barb,Barb,Grassland,Common,false,false,10,1,Starter Unit / Grass Crate,Starter Melee,D,D,1 Energy starter melee unit; primarily used for tutorial & player XP leveling.
+spirit-of-hope,Spirit Of Hope,Grassland,Crafted,false,true,1,0,Crafting Area,0-Cost Healer,D,D,Max Level 1 crafted unit; 0 Energy touch healer.

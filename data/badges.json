@@ -1,0 +1,199 @@
+{
+  "schemaVersion": "1.0.0",
+  "game": "[RELEASE] Reverse Tower Defense",
+  "placeId": 97517793711454,
+  "universeId": 10780237328,
+  "snapshotDate": "2026-12-17",
+  "companionUrl": "https://bylab.app/reverse-tower-defense/codes/",
+  "disclaimer": "Unofficial fan-made dataset. Not affiliated with Roblox or ・Void Squad・.",
+  "totalBadges": 17,
+  "badges": [
+    {
+      "id": 1326173251583686,
+      "name": "Wildheart",
+      "description": "Beat Grassland on Nightmare",
+      "category": "Campaign Nightmare",
+      "awardedCount": 89634,
+      "pastDayAwardedCount": 44078,
+      "winRatePercentage": 11.1,
+      "winRateLabel": "11.1%",
+      "howToUnlock": "Clear Grassland on Nightmare difficulty (also unlocks Sands Of Eternity). Recommended starter duo: Rocky + Knight/Archer."
+    },
+    {
+      "id": 1388199496545684,
+      "name": "Dunewalker",
+      "description": "Beat Sands Of Eternity on Nightmare",
+      "category": "Campaign Nightmare",
+      "awardedCount": 17911,
+      "pastDayAwardedCount": 6947,
+      "winRatePercentage": 1.7,
+      "winRateLabel": "1.7%",
+      "howToUnlock": "Clear Sands Of Eternity on Nightmare difficulty (also unlocks Shiverpeak). Recommended core: Boulder + Monolith + Sun Priest + Bass Booster."
+    },
+    {
+      "id": 2959487860023593,
+      "name": "Icebreaker",
+      "description": "Beat Shiverpeak on Nightmare",
+      "category": "Campaign Nightmare",
+      "awardedCount": 5688,
+      "pastDayAwardedCount": 2153,
+      "winRatePercentage": 0.5,
+      "winRateLabel": "0.5%",
+      "howToUnlock": "Clear Shiverpeak on Nightmare difficulty. Craft Little Sun (250 Ancient Echo) first to prevent Freeze."
+    },
+    {
+      "id": 45669540123100,
+      "name": "Maestro",
+      "description": "Collect all Music Notes",
+      "category": "Lobby Secret",
+      "awardedCount": 10049,
+      "pastDayAwardedCount": 4398,
+      "winRatePercentage": 1.1,
+      "winRateLabel": "1.1%",
+      "howToUnlock": "Find all 10 colored Musical Notes hidden around the lobby (White, Black, Purple, Red, Orange, Green, Blue, Pink, Yellow, Cyan)."
+    },
+    {
+      "id": 457639372849572,
+      "name": "Puppet",
+      "description": "Choose Indecisive and Hopeless in Endless",
+      "category": "Endless Challenge",
+      "awardedCount": 7352,
+      "pastDayAwardedCount": 3105,
+      "winRatePercentage": 0.8,
+      "winRateLabel": "0.8%",
+      "howToUnlock": "During an Endless run, select both the Indecisive and Hopeless modifiers when offered."
+    },
+    {
+      "id": 1434853155775556,
+      "name": "Speedrunner",
+      "description": "Win during wave 1",
+      "category": "Challenge",
+      "awardedCount": 4289,
+      "pastDayAwardedCount": 1623,
+      "winRatePercentage": 0.4,
+      "winRateLabel": "0.4%",
+      "howToUnlock": "Destroy the Main Base before Wave 2 begins. Fastest method: Grassland Chill with high-level Boulder + Bass Booster (Cyan Hype)."
+    },
+    {
+      "id": 851753068525427,
+      "name": "Aura Farmer",
+      "description": "Win solo with only 1 unit spawned",
+      "category": "Challenge",
+      "awardedCount": 3862,
+      "pastDayAwardedCount": 1577,
+      "winRatePercentage": 0.4,
+      "winRateLabel": "0.4%",
+      "howToUnlock": "Enter Grassland Chill solo and spawn only 1 high-level unit (e.g., Lvl 8-10 Boulder) to clear the entire path and base."
+    },
+    {
+      "id": 4329265177149878,
+      "name": "Just a Baby",
+      "description": "Win without spawning units or using potions",
+      "category": "Challenge",
+      "awardedCount": 2619,
+      "pastDayAwardedCount": 1127,
+      "winRatePercentage": 0.3,
+      "winRateLabel": "0.3%",
+      "howToUnlock": "Play co-op with a friend who clears the match while you spawn 0 units and use 0 potions (or let your auto-spawn Boss finish if eligible)."
+    },
+    {
+      "id": 2343782907597599,
+      "name": "Rich! Millionaire!",
+      "description": "Have 1,000,000 Gold",
+      "category": "Economy",
+      "awardedCount": 808,
+      "pastDayAwardedCount": 321,
+      "winRatePercentage": 0.1,
+      "winRateLabel": "0.1%",
+      "howToUnlock": "Hold 1,000,000 Gold at once. Max Skill Tree Gold Boost, join ・Void Squad・ (+20% Gold), and AFK Nightmare."
+    },
+    {
+      "id": 3088348884943458,
+      "name": "Rising Star",
+      "description": "Reach top 100 on any endless leaderboard",
+      "category": "Leaderboard",
+      "awardedCount": 698,
+      "pastDayAwardedCount": 56,
+      "winRatePercentage": 0,
+      "winRateLabel": "0.0%",
+      "howToUnlock": "Post a wave score inside the global Top 100 on Grassland, Sands Of Eternity, or Shiverpeak Endless."
+    },
+    {
+      "id": 4316746327839502,
+      "name": "Unstable",
+      "description": "Reach 50 energy during a game",
+      "category": "Challenge",
+      "awardedCount": 490,
+      "pastDayAwardedCount": 162,
+      "winRatePercentage": 0,
+      "winRateLabel": "0.0%",
+      "howToUnlock": "Accumulate 50 Energy simultaneously in a match using Skill Tree Energy Capacity upgrades, Solar Reactor (+1 Energy/10s), and Energy potions or Endless scaling."
+    },
+    {
+      "id": 1777928379768457,
+      "name": "Overgrown",
+      "description": "Beat round 25 in Grassland Endless",
+      "category": "Endless Milestone",
+      "awardedCount": 326,
+      "pastDayAwardedCount": 128,
+      "winRatePercentage": 0,
+      "winRateLabel": "0.0%",
+      "howToUnlock": "Survive and beat Round 25 in Grassland Endless mode."
+    },
+    {
+      "id": 3846231182150422,
+      "name": "Champion",
+      "description": "Reach top 10 on any endless leaderboard",
+      "category": "Leaderboard",
+      "awardedCount": 120,
+      "pastDayAwardedCount": 18,
+      "winRatePercentage": 0,
+      "winRateLabel": "0.0%",
+      "howToUnlock": "Reach Top 10 on any Endless leaderboard."
+    },
+    {
+      "id": 4187471958999169,
+      "name": "Juiced Up",
+      "description": "Have 10 effects on one of your units at once",
+      "category": "Challenge",
+      "awardedCount": 98,
+      "pastDayAwardedCount": 34,
+      "winRatePercentage": 0,
+      "winRateLabel": "0.0%",
+      "howToUnlock": "Stack 10 simultaneous buffs/effects on a single unit (combine all 4 Bass Booster Hype modes + Aegis Protection + Little Sun Warmth + Potions + Runes + Shields)."
+    },
+    {
+      "id": 3994829329038242,
+      "name": "Sun God",
+      "description": "Beat round 25 in Sands Of Eternity Endless",
+      "category": "Endless Milestone",
+      "awardedCount": 18,
+      "pastDayAwardedCount": 4,
+      "winRatePercentage": 0,
+      "winRateLabel": "0.0%",
+      "howToUnlock": "Beat Round 25 in Sands Of Eternity Endless mode (only 18 players globally as of Dec 17, 2026)."
+    },
+    {
+      "id": 1130464012591210,
+      "name": "The One",
+      "description": "Reach #1 on any endless leaderboard",
+      "category": "Leaderboard",
+      "awardedCount": 18,
+      "pastDayAwardedCount": 2,
+      "winRatePercentage": 0,
+      "winRateLabel": "0.0%",
+      "howToUnlock": "Claim the #1 overall rank on any map's Endless leaderboard."
+    },
+    {
+      "id": 3605689086708882,
+      "name": "Cold Blooded",
+      "description": "Beat round 25 in Shiverpeak Endless",
+      "category": "Endless Milestone",
+      "awardedCount": 5,
+      "pastDayAwardedCount": 0,
+      "winRatePercentage": 0,
+      "winRateLabel": "0.0%",
+      "howToUnlock": "Beat Round 25 in Shiverpeak Endless mode (rarest badge in the game: only 5 players globally as of Dec 17, 2026)."
+    }
+  ]
+}

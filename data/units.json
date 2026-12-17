@@ -1,0 +1,976 @@
+{
+  "schemaVersion": "1.0.0",
+  "game": "[RELEASE] Reverse Tower Defense",
+  "placeId": 97517793711454,
+  "universeId": 10780237328,
+  "creatorGroup": "・Void Squad・",
+  "snapshotDate": "2026-12-17",
+  "companionUrl": "https://bylab.app/reverse-tower-defense/",
+  "disclaimer": "Unofficial fan-made dataset. Not affiliated with Roblox or ・Void Squad・.",
+  "totalUnits": 26,
+  "bassBoosterModes": [
+    {
+      "id": "cyan",
+      "name": "Cyan Hype",
+      "hex": "#22d3ee",
+      "effect": "x1.25 Movespeed & x1.25 Attack Speed",
+      "useCase": "Best for Speedrunner badge (Wave 1 clear with Boulder) and pushing slow tanks down the lane."
+    },
+    {
+      "id": "purple",
+      "name": "Purple Hype",
+      "hex": "#c084fc",
+      "effect": "x1.5 Crit Damage",
+      "useCase": "Stacks with Red Skill Tree crit nodes and high-output carries like Winter's Edge and Sun Priest."
+    },
+    {
+      "id": "green",
+      "name": "Green Hype",
+      "hex": "#4ade80",
+      "effect": "Heals 2.5% Max HP/sec",
+      "useCase": "Sustains high-HP walls like Aegis Of Frost (6,000+ HP) and Snowy Squad through Endless splash waves."
+    },
+    {
+      "id": "red",
+      "name": "Red Hype",
+      "hex": "#ef4444",
+      "effect": "x1.25 Damage",
+      "useCase": "Raw DPS multiplier for breaking dense Sands Of Eternity and Shiverpeak tower clusters."
+    }
+  ],
+  "units": [
+    {
+      "id": "winters-edge",
+      "name": "Winter's Edge",
+      "world": "Shiverpeak",
+      "rarity": "Legendary",
+      "stars": 5,
+      "isBoss": false,
+      "isCrafted": false,
+      "maxLevel": 10,
+      "energyCost": 4,
+      "unlockMethod": "Ice Crate (Shiverpeak)",
+      "goldOrMaterialCost": "Random drop from Ice Crate",
+      "role": "Melee DPS",
+      "tags": [
+        "dps"
+      ],
+      "campaignTier": "S",
+      "endlessTier": "S",
+      "verifiedStatsSummary": "Very high single-target melee DPS; spawns with protective shields so Shiverpeak towers cannot instantly one-shot it.",
+      "ability": "Spawns with free protective shields and deals top-tier melee DPS.",
+      "stats": {
+        "verifiedLevel": null,
+        "maxLevel": 10,
+        "profile": "Very high single-target melee DPS; spawns with protective shields so Shiverpeak towers cannot instantly one-shot it."
+      },
+      "strengths": [
+        "Arguably highest single-target DPS unit in the release build",
+        "Built-in shields protect it while advancing behind a frontline tank",
+        "Scales exceptionally well with Bass Booster Red and Cyan Hype"
+      ],
+      "weaknesses": [
+        "Vulnerable to heavy AoE towers if frontline tank falls",
+        "Requires reaching Shiverpeak and pulling a 5-star Legendary from Ice Crates"
+      ]
+    },
+    {
+      "id": "bass-booster",
+      "name": "Bass Booster",
+      "world": "Lobby Secret",
+      "rarity": "Crafted",
+      "stars": 0,
+      "isBoss": false,
+      "isCrafted": true,
+      "maxLevel": 1,
+      "energyCost": 4,
+      "unlockMethod": "Crafting Area (Secret Quest)",
+      "goldOrMaterialCost": "All 10 Lobby Music Notes + 25,000 Gold",
+      "role": "Aura Support",
+      "tags": [
+        "support"
+      ],
+      "campaignTier": "S",
+      "endlessTier": "S",
+      "verifiedStatsSummary": "Lvl 1 verified (Max 1); HP 100; DMG 0; ATK CD 0s; SPD 8; RNG 15; Aura RNG 20; Spawn CD 25s",
+      "ability": "Mix it up (0.1s recharge): Cycles the next Bass Booster's 20-range Hype aura between Cyan (x1.25 Movespeed & x1.25 attack speed), Purple (x1.5 Crit damage), Green (Heals 2.5% max HP/sec), and Red (x1.25 Damage). Stack all 4 modes simultaneously in active play.",
+      "stats": {
+        "verifiedLevel": 1,
+        "maxLevel": 1,
+        "hp": 100,
+        "damage": 0,
+        "attackCooldown": 0,
+        "movespeed": 8,
+        "attackRange": 15,
+        "auraRange": 20,
+        "spawnCooldown": 25
+      },
+      "strengths": [
+        "Guaranteed craftable S-tier support with zero crate RNG",
+        "All 4 Hype buffs stack when cycling modes during active play",
+        "Essential for Speedrunner badge (Cyan Hype + Boulder), Sands/Shiverpeak clears, and Endless leaderboards"
+      ],
+      "weaknesses": [
+        "Deals 0 damage and has only 100 HP (Max Level 1, cannot be level-upgraded)",
+        "25s spawn cooldown and 4 Energy cost; only 1 mode remains active during AFK auto-spawn"
+      ]
+    },
+    {
+      "id": "eye-of-the-dune",
+      "name": "Eye Of The Dune",
+      "world": "Sands Of Eternity",
+      "rarity": "Mythic",
+      "stars": 6,
+      "isBoss": true,
+      "isCrafted": false,
+      "maxLevel": 10,
+      "energyCost": null,
+      "unlockMethod": "Sand Crate (Sands Of Eternity)",
+      "goldOrMaterialCost": "Mythic drop from Sand Crate (Boss Slot; auto-spawns final wave in Campaign)",
+      "role": "Boss / AoE Debuffer",
+      "tags": [
+        "boss",
+        "dps"
+      ],
+      "campaignTier": "S",
+      "endlessTier": "S",
+      "verifiedStatsSummary": "Very high HP (tankier than Essence Cultist) with full AoE damage to all towers within range.",
+      "ability": "Boss unit (auto-deploys on Wave 5 in Campaign; Endless trigger timing unverified). Unleashes a Cursed AoE ability and deals full AoE damage to all towers within range.",
+      "stats": {
+        "verifiedLevel": null,
+        "maxLevel": 10,
+        "profile": "Very high HP (tankier than Essence Cultist) with full AoE damage to all towers within range."
+      },
+      "strengths": [
+        "Higher base tankiness than Grassland's Essence Cultist",
+        "Full AoE tower damage plus Curse debuff clears dense Sands and Shiverpeak clusters",
+        "Deploys for 0 Energy in the dedicated Mythic Boss Slot"
+      ],
+      "weaknesses": [
+        "Lacks Essence Cultist's full-squad heal",
+        "Low Mythic pull rate from Sand Crates"
+      ]
+    },
+    {
+      "id": "boulder",
+      "name": "Boulder",
+      "world": "Sands Of Eternity",
+      "rarity": "Uncommon",
+      "stars": 2,
+      "isBoss": false,
+      "isCrafted": false,
+      "maxLevel": 10,
+      "energyCost": 2,
+      "unlockMethod": "Sand Crate (Sands Of Eternity)",
+      "goldOrMaterialCost": "Uncommon drop from Sand Crate (easy to max Lvl 10)",
+      "role": "Fast Roller / Pusher",
+      "tags": [
+        "dps"
+      ],
+      "campaignTier": "S",
+      "endlessTier": "A",
+      "verifiedStatsSummary": "Low 2 Energy cost (1 Energy with Energy Mastery); high speed and strong physical lane push.",
+      "ability": "Rolls swiftly down the path dealing damage to towers it passes and physically shoves heavy tanks (like Monolith) forward into range.",
+      "stats": {
+        "verifiedLevel": null,
+        "maxLevel": 10,
+        "profile": "Low 2 Energy cost (1 Energy with Energy Mastery); high speed and strong physical lane push."
+      },
+      "strengths": [
+        "Best value Uncommon in the game; trivial to pull and upgrade to Level 10",
+        "Pairs with Explosive Rune for heavy burst on death",
+        "Core unit for solo Sands Of Eternity AFK farming, Speedrunner badge, and Aura Farmer badge"
+      ],
+      "weaknesses": [
+        "Needs level investment to survive Shiverpeak burst towers alone"
+      ]
+    },
+    {
+      "id": "aegis-of-frost",
+      "name": "Aegis Of Frost",
+      "world": "Shiverpeak",
+      "rarity": "Epic",
+      "stars": 4,
+      "isBoss": false,
+      "isCrafted": false,
+      "maxLevel": 10,
+      "energyCost": 5,
+      "unlockMethod": "Ice Crate (Shiverpeak)",
+      "goldOrMaterialCost": "Epic drop from Ice Crate",
+      "role": "Super Tank / Aura Support",
+      "tags": [
+        "tank",
+        "support",
+        "slowTank"
+      ],
+      "campaignTier": "S",
+      "endlessTier": "S",
+      "verifiedStatsSummary": "Lvl 6 verified (Max 10); HP 6000; DMG 0; ATK CD 0s; SPD 26.3 (with buffs / Swift Slot at Lvl 6); RNG 5; Aura RNG 15",
+      "ability": "Doesn't attack. Gives Protection (-20% damage taken) to all Units within 15 range and grants shields to passing allies (per gameplay showcase).",
+      "stats": {
+        "verifiedLevel": 6,
+        "maxLevel": 10,
+        "hp": 6000,
+        "damage": 0,
+        "attackCooldown": 0,
+        "movespeed": "26.3 (with buffs / Swift Slot at Lvl 6)",
+        "attackRange": 5,
+        "auraRange": 15
+      },
+      "strengths": [
+        "Massive HP wall (6,000 HP verified at Level 6) absorbs late-game Shiverpeak and Endless fire",
+        "Team-wide -20% damage reduction aura dramatically protects glass-cannon DPS and 0-cost units"
+      ],
+      "weaknesses": [
+        "Expensive 5 Energy cost (4 with Energy Mastery)",
+        "Deals 0 damage on its own"
+      ]
+    },
+    {
+      "id": "urn-keeper",
+      "name": "Urn Keeper",
+      "world": "Sands Of Eternity",
+      "rarity": "Crafted",
+      "stars": 0,
+      "isBoss": false,
+      "isCrafted": true,
+      "maxLevel": 1,
+      "energyCost": 2,
+      "unlockMethod": "Crafting Area",
+      "goldOrMaterialCost": "250 Ancient Echo",
+      "role": "Debuffer / Summoner",
+      "tags": [
+        "support"
+      ],
+      "campaignTier": "S",
+      "endlessTier": "S",
+      "verifiedStatsSummary": "Max Level 1 crafted unit; summon strength scales directly with your Mummy upgrade level.",
+      "ability": "On death after reaching a Tower, releases a cursed cloud applying Cursed to Towers within 20 range for 30s and summons 5 Mummies at your Mummy's level.",
+      "stats": {
+        "verifiedLevel": 1,
+        "maxLevel": 1,
+        "skillRange": 20,
+        "profile": "Max Level 1 crafted unit; summon strength scales directly with your Mummy upgrade level."
+      },
+      "strengths": [
+        "Strong 2-Energy value (1 with Energy Mastery) when your Mummy is Level 10",
+        "30-second AoE Curse cloud weakens entire enemy tower clusters at once",
+        "Spawns 5 bodies that immediately soak single-target hits"
+      ],
+      "weaknesses": [
+        "Requires leveling Mummy to maximize summon value and farming 250 Ancient Echo",
+        "Max Level 1 crafted unit (cannot be level-upgraded directly)"
+      ]
+    },
+    {
+      "id": "snowy-squad",
+      "name": "Snowy Squad",
+      "world": "Shiverpeak",
+      "rarity": "Mythic",
+      "stars": 6,
+      "isBoss": true,
+      "isCrafted": false,
+      "maxLevel": 10,
+      "energyCost": null,
+      "unlockMethod": "Ice Crate (Shiverpeak)",
+      "goldOrMaterialCost": "Mythic drop from Ice Crate (Boss Slot; auto-spawns final wave in Campaign)",
+      "role": "Boss / Tank & Nuke",
+      "tags": [
+        "boss",
+        "tank"
+      ],
+      "campaignTier": "A",
+      "endlessTier": "S",
+      "verifiedStatsSummary": "Lvl 3 verified (Max 10); HP 8400; DMG 0",
+      "ability": "Boss unit (auto-deploys on Wave 5 in Campaign; Endless trigger timing unverified). Doesn't deal normal attacks; tanks immense hits and has an active Detonate / on-death explosion dealing 200% of its max HP through tower shields while applying Cold.",
+      "stats": {
+        "verifiedLevel": 3,
+        "maxLevel": 10,
+        "hp": 8400,
+        "damage": 0
+      },
+      "strengths": [
+        "Enormous HP pool (8,400 HP verified at Level 3) converts into a 200% max-HP shield-piercing nuke",
+        "Applies Cold slow to surviving towers",
+        "Game-changing burst for Endless high-wave tower walls"
+      ],
+      "weaknesses": [
+        "Does not chip towers while walking until detonation or death",
+        "Hardest Mythic to obtain (requires Shiverpeak Ice Crates)"
+      ]
+    },
+    {
+      "id": "cryogen",
+      "name": "Cryogen",
+      "world": "Shiverpeak",
+      "rarity": "Rare",
+      "stars": 3,
+      "isBoss": false,
+      "isCrafted": false,
+      "maxLevel": 10,
+      "energyCost": 3,
+      "unlockMethod": "Ice Crate (Shiverpeak)",
+      "goldOrMaterialCost": "Rare drop from Ice Crate",
+      "role": "Ranged DPS / Slow Debuffer",
+      "tags": [
+        "dps",
+        "support"
+      ],
+      "campaignTier": "A",
+      "endlessTier": "S",
+      "verifiedStatsSummary": "3 Energy base (2 with Energy Mastery); ranged carry with tower fire-rate slow.",
+      "ability": "Ranged attacker described as an upgraded Sun Priest that also slows down enemy towers' fire rate.",
+      "stats": {
+        "verifiedLevel": null,
+        "maxLevel": 10,
+        "profile": "3 Energy base (2 with Energy Mastery); ranged carry with tower fire-rate slow."
+      },
+      "strengths": [
+        "Combines strong ranged DPS with tower attack-speed slow",
+        "Much easier to pull and level than 5-star Legendaries (3-star Rare)"
+      ],
+      "weaknesses": [
+        "Fragile if enemy splash or AoE towers reach the backline"
+      ]
+    },
+    {
+      "id": "sun-priest",
+      "name": "Sun Priest",
+      "world": "Sands Of Eternity",
+      "rarity": "Legendary",
+      "stars": 5,
+      "isBoss": false,
+      "isCrafted": false,
+      "maxLevel": 10,
+      "energyCost": 3,
+      "unlockMethod": "Sand Crate (Sands Of Eternity)",
+      "goldOrMaterialCost": "Legendary drop from Sand Crate",
+      "role": "Ranged DPS",
+      "tags": [
+        "dps"
+      ],
+      "campaignTier": "A",
+      "endlessTier": "A",
+      "verifiedStatsSummary": "3 Energy base (2 with Energy Mastery); strong long-range upgrade over Pharaoh's Curse.",
+      "ability": "High-output ranged attacker that outperforms Pharaoh's Curse across Sands Of Eternity and early Shiverpeak.",
+      "stats": {
+        "verifiedLevel": null,
+        "maxLevel": 10,
+        "profile": "3 Energy base (2 with Energy Mastery); strong long-range upgrade over Pharaoh's Curse."
+      },
+      "strengths": [
+        "Huge ranged DPS upgrade from Archer and Pharaoh's Curse",
+        "Reasonable 3 Energy cost (2 with Energy Mastery) for steady backline spam"
+      ],
+      "weaknesses": [
+        "Eventually outscaled in utility by Cryogen in Shiverpeak",
+        "Needs a tank in front against high-range towers"
+      ]
+    },
+    {
+      "id": "monolith",
+      "name": "Monolith",
+      "world": "Sands Of Eternity",
+      "rarity": "Epic",
+      "stars": 4,
+      "isBoss": false,
+      "isCrafted": false,
+      "maxLevel": 10,
+      "energyCost": 4,
+      "unlockMethod": "Sand Crate (Sands Of Eternity)",
+      "goldOrMaterialCost": "Epic drop from Sand Crate",
+      "role": "Heavy Tank",
+      "tags": [
+        "tank",
+        "slowTank"
+      ],
+      "campaignTier": "A",
+      "endlessTier": "A",
+      "verifiedStatsSummary": "4 Energy base (3 with Energy Mastery); dramatically higher HP than Rocky.",
+      "ability": "Massive-HP stationary/ultra-slow frontline wall designed to be shoved down the lane by faster units like Boulder.",
+      "stats": {
+        "verifiedLevel": null,
+        "maxLevel": 10,
+        "profile": "4 Energy base (3 with Energy Mastery); dramatically higher HP than Rocky."
+      },
+      "strengths": [
+        "Enormous HP upgrade over Rocky for Sands Of Eternity and early Shiverpeak",
+        "Great synergy with Boulder pushing it forward and Swift Slot (x1.5 movespeed)"
+      ],
+      "weaknesses": [
+        "Extremely slow on its own; requires pusher units or speed buffs",
+        "Outclassed in pure late-game utility by Aegis Of Frost"
+      ]
+    },
+    {
+      "id": "little-sun",
+      "name": "Little Sun",
+      "world": "Sands Of Eternity",
+      "rarity": "Crafted",
+      "stars": 0,
+      "isBoss": false,
+      "isCrafted": true,
+      "maxLevel": 1,
+      "energyCost": 0,
+      "unlockMethod": "Crafting Area",
+      "goldOrMaterialCost": "250 Ancient Echo",
+      "role": "Anti-Freeze Support",
+      "tags": [
+        "support",
+        "antiFreeze"
+      ],
+      "campaignTier": "A",
+      "endlessTier": "A",
+      "verifiedStatsSummary": "Max Level 1 crafted unit; 0 Energy deploy cost with 20-range Warmth aura.",
+      "ability": "Ignores Towers. Grants Warmth to units within 20 range, preventing your squad from being frozen by Shiverpeak towers.",
+      "stats": {
+        "verifiedLevel": 1,
+        "maxLevel": 1,
+        "auraRange": 20,
+        "profile": "Max Level 1 crafted unit; 0 Energy deploy cost with 20-range Warmth aura."
+      },
+      "strengths": [
+        "0 Energy cost: completely free to deploy alongside any squad",
+        "Mandatory counter for Shiverpeak Nightmare and Endless freeze mechanics",
+        "Ignores towers to keep pace with your pushing squad"
+      ],
+      "weaknesses": [
+        "Provides no combat value outside Shiverpeak (skip on Grassland and Sands)",
+        "Max Level 1 crafted unit (no level upgrades)"
+      ]
+    },
+    {
+      "id": "essence-cultist",
+      "name": "Essence Cultist",
+      "world": "Grassland",
+      "rarity": "Mythic",
+      "stars": 6,
+      "isBoss": true,
+      "isCrafted": false,
+      "maxLevel": 10,
+      "energyCost": null,
+      "unlockMethod": "Grass Crate (Grassland)",
+      "goldOrMaterialCost": "Mythic drop from Grass Crate (Boss Slot; auto-spawns final wave in Campaign)",
+      "role": "Boss / Squad Healer",
+      "tags": [
+        "boss",
+        "support"
+      ],
+      "campaignTier": "A",
+      "endlessTier": "B",
+      "verifiedStatsSummary": "Lvl 1 verified (Max 10); HP 680; DMG 5; ATK CD 0.5s; SPD 8; RNG 20; Skill RNG 40; Skill CD 60s; Spawn CD 0s",
+      "ability": "Boss unit (auto-deploys on Wave 5 in Campaign; Endless trigger timing unverified). Active Ability Vital Pulse (60s recharge, 40 range): Heals all nearby Units to full health.",
+      "stats": {
+        "verifiedLevel": 1,
+        "maxLevel": 10,
+        "hp": 680,
+        "damage": 5,
+        "attackCooldown": 0.5,
+        "movespeed": 8,
+        "attackRange": 20,
+        "skillRange": 40,
+        "skillCooldown": "60s",
+        "spawnCooldown": 0
+      },
+      "strengths": [
+        "Easiest Mythic Boss to farm via AFK Grassland Nightmare (8 crates per clear)",
+        "Fast 0.5s attack cooldown at 20 attack range",
+        "Vital Pulse full-team heal (40 range) can save entire Sands and Shiverpeak pushes"
+      ],
+      "weaknesses": [
+        "Lower raw HP pool than Eye Of The Dune and Snowy Squad in deep Endless"
+      ]
+    },
+    {
+      "id": "pharaohs-curse",
+      "name": "Pharaoh's Curse",
+      "world": "Sands Of Eternity",
+      "rarity": "Rare",
+      "stars": 3,
+      "isBoss": false,
+      "isCrafted": false,
+      "maxLevel": 10,
+      "energyCost": 2,
+      "unlockMethod": "Sand Crate (Sands Of Eternity)",
+      "goldOrMaterialCost": "Rare drop from Sand Crate",
+      "role": "Ranged DPS",
+      "tags": [
+        "dps"
+      ],
+      "campaignTier": "A",
+      "endlessTier": "B",
+      "verifiedStatsSummary": "2 Energy base (1 with Energy Mastery); reliable mid-game ranged damage.",
+      "ability": "Reliable mid-game ranged attacker from Sands Of Eternity crates.",
+      "stats": {
+        "verifiedLevel": null,
+        "maxLevel": 10,
+        "profile": "2 Energy base (1 with Energy Mastery); reliable mid-game ranged damage."
+      },
+      "strengths": [
+        "Cheap 2 Energy cost (1 with Energy Mastery)",
+        "Easy to pull and level as your bridge ranged DPS before pulling Sun Priest"
+      ],
+      "weaknesses": [
+        "Strictly outclassed once you level Sun Priest or Cryogen"
+      ]
+    },
+    {
+      "id": "mummy",
+      "name": "Mummy",
+      "world": "Sands Of Eternity",
+      "rarity": "Common",
+      "stars": 1,
+      "isBoss": false,
+      "isCrafted": false,
+      "maxLevel": 10,
+      "energyCost": 0,
+      "unlockMethod": "Sand Crate (Sands Of Eternity)",
+      "goldOrMaterialCost": "Common drop from Sand Crate (very easy to max Lvl 10)",
+      "role": "0-Cost Swarm / Debuffer",
+      "tags": [
+        "support"
+      ],
+      "campaignTier": "A",
+      "endlessTier": "A",
+      "verifiedStatsSummary": "0 Energy cost; synergies directly with Urn Keeper (spawns 5 Mummies at your Mummy's level).",
+      "ability": "Costs 0 Energy. Deals solid chip damage behind a tank and applies Curse on death to the tower that killed it, reducing that tower damage.",
+      "stats": {
+        "verifiedLevel": null,
+        "maxLevel": 10,
+        "profile": "0 Energy cost; synergies directly with Urn Keeper (spawns 5 Mummies at your Mummy's level)."
+      },
+      "strengths": [
+        "0 Energy cost provides free bonus damage, body-blocking, and Curse debuffs",
+        "Mandatory to upgrade to Level 10 if running Urn Keeper",
+        "Pairs cleanly with Boulder for easy Sands Of Eternity AFK runs"
+      ],
+      "weaknesses": [
+        "Not worth a slot before unlocking extra Unit Slots (Army Expansion) in the Skill Tree"
+      ]
+    },
+    {
+      "id": "frost-spike",
+      "name": "Frost Spike",
+      "world": "Shiverpeak",
+      "rarity": "Uncommon",
+      "stars": 2,
+      "isBoss": false,
+      "isCrafted": false,
+      "maxLevel": 10,
+      "energyCost": 3,
+      "unlockMethod": "Ice Crate (Shiverpeak)",
+      "goldOrMaterialCost": "Uncommon drop from Ice Crate",
+      "role": "Damage Reflector / Bruiser",
+      "tags": [
+        "dps"
+      ],
+      "campaignTier": "B",
+      "endlessTier": "B",
+      "verifiedStatsSummary": "3 Energy base (2 with Energy Mastery); reflects incoming tower damage.",
+      "ability": "Redirects/reflects a portion of incoming damage back at attacking towers.",
+      "stats": {
+        "verifiedLevel": null,
+        "maxLevel": 10,
+        "profile": "3 Energy base (2 with Energy Mastery); reflects incoming tower damage."
+      },
+      "strengths": [
+        "Specifically punishes rapid-fire and AoE towers in Shiverpeak",
+        "Easy Uncommon rarity to upgrade rapidly to Level 10"
+      ],
+      "weaknesses": [
+        "3 Energy cost is steeper than Boulder; falls off against low-DPS tanky towers"
+      ]
+    },
+    {
+      "id": "frost-bound",
+      "name": "Frost Bound",
+      "world": "Shiverpeak",
+      "rarity": "Crafted",
+      "stars": 0,
+      "isBoss": false,
+      "isCrafted": true,
+      "maxLevel": 1,
+      "energyCost": 5,
+      "unlockMethod": "Crafting Area",
+      "goldOrMaterialCost": "250 Cryo Echo",
+      "role": "AoE Slow Debuffer",
+      "tags": [
+        "support"
+      ],
+      "campaignTier": "B",
+      "endlessTier": "A",
+      "verifiedStatsSummary": "Max Level 1 crafted unit; wide 25-range Frostbite tower slow aura.",
+      "ability": "Applies Frostbite to Towers within 25 range, heavily slowing enemy tower attack speed.",
+      "stats": {
+        "verifiedLevel": 1,
+        "maxLevel": 1,
+        "auraRange": 25,
+        "profile": "Max Level 1 crafted unit; wide 25-range Frostbite tower slow aura."
+      },
+      "strengths": [
+        "Massive 25-range Frostbite aura slows entire clusters of late-game towers",
+        "Strong defensive utility in Endless rounds when stacked behind Aegis Of Frost"
+      ],
+      "weaknesses": [
+        "High 5 Energy cost (4 with Energy Mastery) and 250 Cryo Echo grind",
+        "Max Level 1 crafted unit (no level upgrades)"
+      ]
+    },
+    {
+      "id": "chilly-billy",
+      "name": "Chilly Billy",
+      "world": "Shiverpeak",
+      "rarity": "Crafted",
+      "stars": 0,
+      "isBoss": false,
+      "isCrafted": true,
+      "maxLevel": 1,
+      "energyCost": 3,
+      "unlockMethod": "Crafting Area",
+      "goldOrMaterialCost": "250 Cryo Echo",
+      "role": "Spawner",
+      "tags": [
+        "dps"
+      ],
+      "campaignTier": "B",
+      "endlessTier": "B",
+      "verifiedStatsSummary": "Max Level 1 crafted unit; summons scale with your Snowy's level.",
+      "ability": "Summons a Snowy every 10s at your Snowy's level.",
+      "stats": {
+        "verifiedLevel": 1,
+        "maxLevel": 1,
+        "profile": "Max Level 1 crafted unit; summons scale with your Snowy's level."
+      },
+      "strengths": [
+        "Sustained free burst Snowy output in longer fights if kept alive behind tanks",
+        "Scales directly with Snowy's upgrade level"
+      ],
+      "weaknesses": [
+        "3 Energy cost feels redundant in short matches when Snowy itself costs 0 Energy",
+        "Max Level 1 crafted unit (no level upgrades)"
+      ]
+    },
+    {
+      "id": "snowy",
+      "name": "Snowy",
+      "world": "Shiverpeak",
+      "rarity": "Common",
+      "stars": 1,
+      "isBoss": false,
+      "isCrafted": false,
+      "maxLevel": 10,
+      "energyCost": 0,
+      "unlockMethod": "Ice Crate (Shiverpeak)",
+      "goldOrMaterialCost": "Common drop from Ice Crate",
+      "role": "0-Cost Burst Nuker",
+      "tags": [
+        "dps"
+      ],
+      "campaignTier": "B",
+      "endlessTier": "C",
+      "verifiedStatsSummary": "0 Energy cost; throws itself at towers for burst damage on death.",
+      "ability": "Costs 0 Energy. Hurls itself at enemy towers to deal high burst damage at the cost of dying immediately.",
+      "stats": {
+        "verifiedLevel": null,
+        "maxLevel": 10,
+        "profile": "0 Energy cost; throws itself at towers for burst damage on death."
+      },
+      "strengths": [
+        "0 Energy cost makes it great for speedrunning earlier maps and filler slots",
+        "Synergizes with Aegis Of Frost shields and Chilly Billy spawner"
+      ],
+      "weaknesses": [
+        "Dies instantly on impact; overshadowed by Mummy's Curse utility in Endless"
+      ]
+    },
+    {
+      "id": "rock-golem",
+      "name": "Rock Golem",
+      "world": "Grassland",
+      "rarity": "Legendary",
+      "stars": 5,
+      "isBoss": false,
+      "isCrafted": false,
+      "maxLevel": 10,
+      "energyCost": 4,
+      "unlockMethod": "Grass Crate (Grassland)",
+      "goldOrMaterialCost": "Legendary drop from Grass Crate",
+      "role": "Heavy Tank / Bruiser",
+      "tags": [
+        "tank",
+        "slowTank"
+      ],
+      "campaignTier": "B",
+      "endlessTier": "C",
+      "verifiedStatsSummary": "Lvl 2 verified (Max 10); HP 420 (350 at Lvl 1); DMG 18 (15 at Lvl 1); ATK CD 5s; SPD 10; RNG 6; Spawn CD 15s",
+      "ability": "High-HP, hard-hitting Grassland Legendary bruiser (\"Big and dangerous\").",
+      "stats": {
+        "verifiedLevel": 2,
+        "maxLevel": 10,
+        "hp": "420 (350 at Lvl 1)",
+        "damage": "18 (15 at Lvl 1)",
+        "attackCooldown": 5,
+        "movespeed": 10,
+        "attackRange": 6,
+        "spawnCooldown": 15
+      },
+      "strengths": [
+        "Dominates Grassland Nightmare and helps bridge the harsh World 1 to World 2 difficulty spike",
+        "Strong combination of tankiness and melee burst"
+      ],
+      "weaknesses": [
+        "4 Energy cost and 15s spawn cooldown",
+        "Outscaled in HP by Monolith and Aegis Of Frost in later worlds"
+      ]
+    },
+    {
+      "id": "knight",
+      "name": "Knight",
+      "world": "Grassland",
+      "rarity": "Epic",
+      "stars": 4,
+      "isBoss": false,
+      "isCrafted": false,
+      "maxLevel": 10,
+      "energyCost": 2,
+      "unlockMethod": "Grass Crate (Grassland)",
+      "goldOrMaterialCost": "Epic drop from Grass Crate",
+      "role": "Fast Shielded Bruiser",
+      "tags": [
+        "tank",
+        "dps"
+      ],
+      "campaignTier": "B",
+      "endlessTier": "D",
+      "verifiedStatsSummary": "Lvl 1 verified (Max 10); HP 70; DMG 6; ATK CD 3s; SPD 15; RNG 6; Spawn CD 8s",
+      "ability": "Fast melee fighter that spawns with 1 Shield blocking the first incoming tower hit.",
+      "stats": {
+        "verifiedLevel": 1,
+        "maxLevel": 10,
+        "hp": 70,
+        "damage": 6,
+        "attackCooldown": 3,
+        "movespeed": 15,
+        "attackRange": 6,
+        "spawnCooldown": 8
+      },
+      "strengths": [
+        "MVP early-game Grassland Nightmare AFK farmer alongside Rocky",
+        "Built-in Shield absorbs high-damage Ballista shots; fast 15 movespeed"
+      ],
+      "weaknesses": [
+        "Runs ahead of slower tanks like Rocky and dies fast in Sands Of Eternity",
+        "Replaced once you unlock Boulder and Sands units"
+      ]
+    },
+    {
+      "id": "rocky",
+      "name": "Rocky",
+      "world": "Grassland",
+      "rarity": "Rare",
+      "stars": 3,
+      "isBoss": false,
+      "isCrafted": false,
+      "maxLevel": 10,
+      "energyCost": 2,
+      "unlockMethod": "Grass Crate (Grassland)",
+      "goldOrMaterialCost": "Rare drop from Grass Crate",
+      "role": "Early Tank",
+      "tags": [
+        "tank"
+      ],
+      "campaignTier": "B",
+      "endlessTier": "D",
+      "verifiedStatsSummary": "Lvl 1 verified (Max 10); HP 125; DMG 3; ATK CD 4s; SPD 8; RNG 6; Spawn CD 6s",
+      "ability": "Sturdy early-game meatshield with 125 base HP and a short 6s spawn cooldown.",
+      "stats": {
+        "verifiedLevel": 1,
+        "maxLevel": 10,
+        "hp": 125,
+        "damage": 3,
+        "attackCooldown": 4,
+        "movespeed": 8,
+        "attackRange": 6,
+        "spawnCooldown": 6
+      },
+      "strengths": [
+        "Best beginner tank; carries the entire Grassland progression with Archer or Knight",
+        "Fast 6s spawn cooldown lets you stack tanks consistently"
+      ],
+      "weaknesses": [
+        "Strictly outclassed in HP by Monolith (World 2) and Aegis Of Frost (World 3)"
+      ]
+    },
+    {
+      "id": "solar-reactor",
+      "name": "Solar Reactor",
+      "world": "Sands Of Eternity",
+      "rarity": "Crafted",
+      "stars": 0,
+      "isBoss": false,
+      "isCrafted": true,
+      "maxLevel": 1,
+      "energyCost": 6,
+      "unlockMethod": "Crafting Area",
+      "goldOrMaterialCost": "250 Ancient Echo",
+      "role": "Energy Generator",
+      "tags": [
+        "support"
+      ],
+      "campaignTier": "C",
+      "endlessTier": "A",
+      "verifiedStatsSummary": "Max Level 1 crafted unit; passive +1 Energy every 10s.",
+      "ability": "Doesn't attack. Generates +1 Energy every 10s.",
+      "stats": {
+        "verifiedLevel": 1,
+        "maxLevel": 1,
+        "profile": "Max Level 1 crafted unit; passive +1 Energy every 10s."
+      },
+      "strengths": [
+        "Key enabler for the Unstable badge (Reach 50 energy during a game)",
+        "Pays off in long Endless runs where energy generation compounds"
+      ],
+      "weaknesses": [
+        "Very expensive 6 Energy upfront (needs 60s alive just to break even)",
+        "Too slow for short 5-wave campaign clears; Max Level 1 only"
+      ]
+    },
+    {
+      "id": "archer",
+      "name": "Archer",
+      "world": "Grassland",
+      "rarity": "Uncommon",
+      "stars": 2,
+      "isBoss": false,
+      "isCrafted": false,
+      "maxLevel": 10,
+      "energyCost": 1,
+      "unlockMethod": "Grass Crate (Grassland)",
+      "goldOrMaterialCost": "Uncommon drop from Grass Crate",
+      "role": "Early Ranged DPS",
+      "tags": [
+        "dps"
+      ],
+      "campaignTier": "C",
+      "endlessTier": "D",
+      "verifiedStatsSummary": "Lvl 1 verified (Max 10); HP 13; DMG 2.5; ATK CD 2s; SPD 12; RNG 15; Spawn CD 6s",
+      "ability": "Cheap 1-Energy ranged attacker (15 range) ideal for shooting safely behind Rocky.",
+      "stats": {
+        "verifiedLevel": 1,
+        "maxLevel": 10,
+        "hp": 13,
+        "damage": 2.5,
+        "attackCooldown": 2,
+        "movespeed": 12,
+        "attackRange": 15,
+        "spawnCooldown": 6
+      },
+      "strengths": [
+        "Ultra-cheap 1 Energy cost and easy to max Level 10 from Grassland farming",
+        "Rocky + Archer duo clears all of Grassland reliably"
+      ],
+      "weaknesses": [
+        "Only 13 base HP: gets one-shot by splash Cannons if unprotected",
+        "Replaced by Pharaoh's Curse, Sun Priest, and Cryogen"
+      ]
+    },
+    {
+      "id": "sproutling",
+      "name": "Sproutling",
+      "world": "Grassland",
+      "rarity": "Crafted",
+      "stars": 0,
+      "isBoss": false,
+      "isCrafted": true,
+      "maxLevel": 1,
+      "energyCost": 4,
+      "unlockMethod": "Crafting Area",
+      "goldOrMaterialCost": "250 Life Echo",
+      "role": "Shield Support",
+      "tags": [
+        "support"
+      ],
+      "campaignTier": "C",
+      "endlessTier": "B",
+      "verifiedStatsSummary": "Max Level 1 crafted unit; plants shield sprouts every 45-60s.",
+      "ability": "Plants a Sprout on the path every 45-60s. Every unit that passes a Sprout gains +1 Shield.",
+      "stats": {
+        "verifiedLevel": 1,
+        "maxLevel": 1,
+        "profile": "Max Level 1 crafted unit; plants shield sprouts every 45-60s."
+      },
+      "strengths": [
+        "Can grant repeatable shields down the lane in long Endless waves"
+      ],
+      "weaknesses": [
+        "45-60s plant interval is too slow for fast 1-minute campaign clears",
+        "Redundant with the Skill Tree Reinforce (+1 Shield) node and Aegis Of Frost; Max Level 1 only"
+      ]
+    },
+    {
+      "id": "barb",
+      "name": "Barb",
+      "world": "Grassland",
+      "rarity": "Common",
+      "stars": 1,
+      "isBoss": false,
+      "isCrafted": false,
+      "maxLevel": 10,
+      "energyCost": 1,
+      "unlockMethod": "Starter Unit / Grass Crate",
+      "goldOrMaterialCost": "Free starter unit",
+      "role": "Starter Melee",
+      "tags": [
+        "dps"
+      ],
+      "campaignTier": "D",
+      "endlessTier": "D",
+      "verifiedStatsSummary": "1 Energy starter melee unit; primarily used for tutorial & player XP leveling.",
+      "ability": "Basic melee fighter with no special passive.",
+      "stats": {
+        "verifiedLevel": null,
+        "maxLevel": 10,
+        "profile": "1 Energy starter melee unit; primarily used for tutorial & player XP leveling."
+      },
+      "strengths": [
+        "Free from minute one and cheapest unit to level up for +100 player XP per upgrade"
+      ],
+      "weaknesses": [
+        "Immediately outclassed by Rocky, Archer, and Knight after your first few Grass Crates"
+      ]
+    },
+    {
+      "id": "spirit-of-hope",
+      "name": "Spirit Of Hope",
+      "world": "Grassland",
+      "rarity": "Crafted",
+      "stars": 0,
+      "isBoss": false,
+      "isCrafted": true,
+      "maxLevel": 1,
+      "energyCost": 0,
+      "unlockMethod": "Crafting Area",
+      "goldOrMaterialCost": "250 Life Echo",
+      "role": "0-Cost Healer",
+      "tags": [
+        "support"
+      ],
+      "campaignTier": "D",
+      "endlessTier": "D",
+      "verifiedStatsSummary": "Max Level 1 crafted unit; 0 Energy touch healer.",
+      "ability": "Doesn't attack. Restores 10% Health to every unit it touches. Can't push Units.",
+      "stats": {
+        "verifiedLevel": 1,
+        "maxLevel": 1,
+        "profile": "Max Level 1 crafted unit; 0 Energy touch healer."
+      },
+      "strengths": [
+        "0 Energy cost; niche early sustain or Juiced Up buff-stacking filler"
+      ],
+      "weaknesses": [
+        "10% touch heal is overshadowed by Bass Booster Green Hype (2.5%/s aura), Vital Rune, and Essence Cultist",
+        "Costs 250 Life Echo better spent on Rune Crates early on; Max Level 1 only"
+      ]
+    }
+  ]
+}
